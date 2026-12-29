@@ -1,0 +1,21 @@
+{
+ "playerId": "",
+ "combo": 0,
+ "score": 0,
+ "goldNoteNumber": 0,
+ "silverNoteNumber": 0,
+ "bronzeNoteNumber": 0,
+ "processId": false,
+ "isPerfectFullCombo": false,
+ "isFullCombo": false,
+ "logInfo": {
+  "id": "",
+  "music_version_id": 0,
+  "auto_flg": false,
+  "voltage_rate": 0.0,
+  "judge_info": "",
+  "note_speed": 0.0,
+  "skin_info": ""
+ },
+ "eventId": 0
+}

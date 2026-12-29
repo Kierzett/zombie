@@ -1,0 +1,25 @@
+{
+ "user_room": [
+  {
+   "id": "1",
+   "playerId": "1000000001",
+   "receiveLikeCount": 0,
+   "sendLikeCount": 0,
+   "dailySendLikeCount": 0,
+   "lastSendLikedAt": "2024-01-01 00:00:00"
+  }
+ ],
+ "user_room_page": [
+  {
+   "id": "1",
+   "pageIndex": 1,
+   "name": "Room 1",
+   "status": 2,
+   "formations": "",
+   "lastFormedAt": "2024-01-01 00:00:00",
+   "playerId": ""
+  }
+ ],
+ "user_room_bg": [],
+ "user_room_display": []
+}
