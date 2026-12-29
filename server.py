@@ -11,9 +11,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 os.chdir(AQUI)  # para poder lanzarlo desde cualquier carpeta
 
 # None: URLs originales (con mitmproxy). Para el juego parcheado: "http://127.0.0.1:8000"
-BASE = None
+BASE = "http://127.0.0.1:8000"
 # opcional: carpeta con los assets, si el juego todavia tiene que bajarlos
-ASSETS_DIR = r"F:\Android juegos\senaraa\and"
+ASSETS_DIR = r"path"
 
 
 def settings():
